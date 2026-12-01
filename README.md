@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi there! 👋 I'm Dhanavishni
 
-<!--
-**dhanavishni2008-lang/dhanavishni2008-lang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Engineering Student | 2nd Year
 
-Here are some ideas to get you started:
+# 👩‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- I am a passionate Computer Science Engineering student.
+- Interested in programming and software development.
+- Currently improving my coding and technical skills.
+- I love learning new technologies and exploring new ideas.
+
+# 💻 Technical Skills
+
+- C Programming
+- Java
+- Python
+
+# 🎯 Career Goal
+
+To become a skilled software developer and build innovative real-world applications.
+
+# 🌱 Currently Learning
+
+- Data Structures
+- Programming
+- Web Development
+
+# ✨ Thank You for Visiting My Profile!
