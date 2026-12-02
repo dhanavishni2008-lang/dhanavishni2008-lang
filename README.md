@@ -14,6 +14,8 @@
 - C Programming
 - Java
 - Python
+- HTML
+- CSS
 
 # 🎯 Career Goal
 
